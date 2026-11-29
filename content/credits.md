@@ -1,6 +1,6 @@
 ---
 title: "Citation Guide"
-date: 2026-11-21
+date: 2026-11-28
 draft: false
 layout: page
 ---
