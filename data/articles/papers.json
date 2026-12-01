@@ -195,17 +195,17 @@
             "2026MNRAS.546ag068M",
             "2026MNRAS.548ag748G",
             "2026MNRAS.552g1744V",
-            "2026MNRAS.tmp.1621V",
+            "2026MNRAS.553g2040M",
             "2026arXiv260114235L",
             "2026arXiv260121782F",
             "2026arXiv260315791O",
             "2026arXiv260400158L",
-            "2026arXiv260422927M",
             "2026arXiv260610009C",
-            "2026arXiv260712525K",
             "2026arXiv260818342C",
             "2026arXiv260928712B",
-            "2026arXiv261027807B"
+            "2026arXiv260935720D",
+            "2026arXiv261027807B",
+            "2026arXiv261105461K"
         ]
     },
     {
@@ -5450,6 +5450,21 @@
     },
     {
         "author": [
+            "Magee, M. R."
+        ],
+        "bibstem": [
+            "MNRAS",
+            "MNRAS.553"
+        ],
+        "title": [
+            "Quantitative modelling of type Ia supernovae spectral time series - II. Exploring the diversity of thermonuclear explosion scenarios"
+        ],
+        "year": "2026",
+        "publisher": "OUP",
+        "bibcode": "2026MNRAS.553g2040M"
+    },
+    {
+        "author": [
             "LSST Dark Energy Science Collaboration",
             "Aubourg, Eric",
             "Avestruz, Camille",
@@ -5582,20 +5597,6 @@
     },
     {
         "author": [
-            "Magee, M. R."
-        ],
-        "bibstem": [
-            "arXiv",
-            "arXiv2604"
-        ],
-        "title": [
-            "Quantitative modelling of type Ia supernovae spectral time series II: Exploring the diversity of thermonuclear explosion scenarios"
-        ],
-        "year": "2026",
-        "bibcode": "2026arXiv260422927M"
-    },
-    {
-        "author": [
             "Chen, Ting-Wan",
             "Aryan, Amar",
             "Yang, Sheng",
@@ -5661,30 +5662,6 @@
         ],
         "year": "2026",
         "bibcode": "2026arXiv260610009C"
-    },
-    {
-        "author": [
-            "Kurre, Mulchand",
-            "Sahu, K. R.",
-            "Tiwari, Shrutika",
-            "Patel, Yogita",
-            "Chakradhari, N. K.",
-            "Sahu, D. K.",
-            "Teja, Rishabh Singh",
-            "Anupama, G. C.",
-            "Singh, Mridweeka",
-            "Dutta, Anirban",
-            "Gangopadhyay, Anjasha"
-        ],
-        "bibstem": [
-            "arXiv",
-            "arXiv2607"
-        ],
-        "title": [
-            "Photometric and Spectroscopic Studies of Type Ic Supernovae SN 2020akf and SN 2021mxx"
-        ],
-        "year": "2026",
-        "bibcode": "2026arXiv260712525K"
     },
     {
         "author": [
@@ -5810,6 +5787,25 @@
     },
     {
         "author": [
+            "Das, Hrishav",
+            "Dutta, Anirban",
+            "Sahu, Devendra K.",
+            "Anupama, G. C.",
+            "Kadam, Prathamesh S.",
+            "Swain, Vishwajeet"
+        ],
+        "bibstem": [
+            "arXiv",
+            "arXiv2609"
+        ],
+        "title": [
+            "SN 2025qe: A case study of diversity in low-luminosity thermonuclear explosions"
+        ],
+        "year": "2026",
+        "bibcode": "2026arXiv260935720D"
+    },
+    {
+        "author": [
             "Bhattacharjee, Snehasish",
             "Pan, Yen-Chen",
             "Dutta, Anirban",
@@ -5827,5 +5823,28 @@
         ],
         "year": "2026",
         "bibcode": "2026arXiv261027807B"
+    },
+    {
+        "author": [
+            "Kunnumkai, Keerthi",
+            "Palmese, Antonella",
+            "Wevers, Thomas",
+            "Bulla, Mattia",
+            "Gezari, Suvi",
+            "Perlmutter, Saul",
+            "Rivera Sandoval, Liliana",
+            "Stefansson, Gudmundur",
+            "Rigault, Mickael",
+            "Roy, Arpita"
+        ],
+        "bibstem": [
+            "arXiv",
+            "arXiv2611"
+        ],
+        "title": [
+            "Characterizing Gravitational Wave Electromagnetic Counterparts with the Schmidt Observatory System"
+        ],
+        "year": "2026",
+        "bibcode": "2026arXiv261105461K"
     }
 ]
