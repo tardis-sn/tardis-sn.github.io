@@ -1,13 +1,13 @@
 ---
 title: "Citation Guide"
-date: 2026-11-28
+date: 2026-12-05
 draft: false
 layout: page
 ---
 
 # Credits & Publication Policies {#tardiscredits}
 
-[![DOI_BADGE](https://img.shields.io/badge/DOI-10.5281/zenodo.4046400-blue)](https://doi.org/10.5281/zenodo.4046400)
+[![DOI_BADGE](https://img.shields.io/badge/DOI-10.5281/zenodo.4640326-blue)](https://doi.org/10.5281/zenodo.4640326)
 
 We provide TARDIS as a free, open-source tool. If you are using it,
 please adhere to a few policies and acknowledge the TARDIS Team.
@@ -22,7 +22,7 @@ add the following paragraph to the Acknowledgement section:
 ```
 This research made use of \textsc{tardis}, a community-developed
 software package for spectral synthesis in supernovae
-\citep{2014MNRAS.440..387K, kerzendorf_2026_24046400}. The development
+\citep{2014MNRAS.440..387K, kerzendorf_2026_24640326}. The development
 of \textsc{tardis} received support from GitHub, the Google Summer of
 Code initiative, and from ESA's Summer of Code in Space program.
 \textsc{tardis} is a fiscally sponsored project of NumFOCUS.
@@ -81,7 +81,7 @@ archivePrefix = {arXiv},
 ```
 
 ``` bibtex
-@software{kerzendorf_2026_24046400,
+@software{kerzendorf_2026_24640326,
   author       = {Kerzendorf, Wolfgang and
                   Sim, Stuart and
                   Vogl, Christian and
@@ -113,78 +113,78 @@ archivePrefix = {arXiv},
                   Fullard, Andrew and
                   Barbosa, Talytha and
                   Yu, Jenny and
-                  O'Brien, Jack and
                   Sondhi, Dhruv and
+                  O'Brien, Jack and
                   Shields, Josh and
                   Patel, Maryam and
                   Varanasi, Kaushik and
                   Rathi, Shikha and
-                  Chitchyan, Sona and
                   Gillanders, James and
+                  Chitchyan, Sona and
                   McClellan, Connor and
-                  Marie Lynn, Haille and
                   Gupta, Sumit and
                   Savel, Arjun and
                   Singh, Shreyas and
-                  Shah, Swayam and
+                  Marie Lynn, Haille and
                   Eweis, Youssef and
                   Reinecke, Martin and
+                  Shah, Swayam and
                   Holas, Alexander and
-                  Visser, Erin and
                   Bylund, Tomas and
-                  Bentil, Laud and
+                  Visser, Erin and
                   Black, William and
+                  Bentil, Laud and
+                  Lu, Jing and
                   Kumar, Asish and
+                  Groneck, Ryan and
                   Dutta, Anirban and
                   Saraf, Shreyans and
-                  Groneck, Ryan and
-                  Lu, Jing and
                   Eguren, Jordi and
-                  Bartnik, Matthew and
                   Kumar, Ansh and
+                  Bartnik, Matthew and
                   Srivastava, Sarthak and
-                  Varma Buddaraju, Rohith and
                   Magee, Mark and
+                  Varma Buddaraju, Rohith and
                   Alam, Arib and
-                  Daksh, Ayushi and
-                  Kambham, Satwik and
                   Livneh, Ran and
-                  Powers, Cecelia and
+                  Kambham, Satwik and
+                  Daksh, Ayushi and
                   Roldan, Israel and
-                  Bhakar, Jayant and
-                  Dadu, Aaryan and
                   Rao, Rishmita and
-                  Rajagopalan, Srinath and
+                  Powers, Cecelia and
                   Mishra, Sashank and
+                  Dadu, Aaryan and
+                  Bhakar, Jayant and
+                  Rajagopalan, Srinath and
                   Nitish, P and
-                  Reichenbach, John and
                   Actions, GitHub and
+                  Reichenbach, John and
                   Jain, Rinkle and
-                  Gupta, Harshul and
                   Singh, Sourav and
-                  Brar, Antreev and
                   Chaumal, Aarya and
-                  Matsumura, Yuki and
+                  Brar, Antreev and
+                  Gupta, Harshul and
                   Gangbhoj, Riddhi and
-                  Sofiatti, Caroline and
-                  Kunisetty, Saanvi and
-                  Patidar, Abhishek and
-                  Kowalski, Nathan and
-                  Talegaonkar, Chinmay and
                   Selsing, Jonatan and
                   Gupta, Angel and
+                  Sofiatti, Caroline and
+                  Kowalski, Nathan and
+                  Talegaonkar, Chinmay and
                   Perkins, Haille and
+                  Matsumura, Yuki and
+                  Patidar, Abhishek and
+                  Kunisetty, Saanvi and
                   Aggarwal, Yash and
                   L. Lim, P. and
                   Patra, Nilesh and
-                  Buchner, Johannes and
                   Volodin, Dmitry and
-                  Vieira, Nicholas and
-                  Diddige, Harshitha and
                   Bhandari, Jhalak and
+                  Vieira, Nicholas and
+                  Karthik Koundinya, G and
+                  Diddige, Harshitha and
                   Sarafina, Nance and
+                  Buchner, Johannes and
                   Yap, Kevin and
-                  Nagadevi, Kona and
                   Martinez, Laureano and
                   Truong, Le and
                   Zingale, Michael and
@@ -192,14 +192,15 @@ archivePrefix = {arXiv},
                   Zaheer, Musabbiha and
                   Lemoine, Thom and
                   Wahi, Ujjwal and
-                  Watson, Clyde and
-                  Gupta, Suyash and
                   Jaiswal, Abhayraj and
-                  Kumar, Aman and
-                  Nayak U, Ashwin and
-                  Kumar, Atul and
-                  Dasgupta, Debajyoti and
+                  Gupta, Suyash and
                   PATIDAR, ABHISHEK and
+                  Kumar, Atul and
+                  Nayak U, Ashwin and
+                  Kumar, Aman and
+                  Watson, Clyde and
+                  Dasgupta, Debajyoti and
+                  Nagadevi, Kona and
                   Chen, Nutan and
                   Singh Rathore, Parikshit and
                   Patel, Pratik and
@@ -208,12 +209,12 @@ archivePrefix = {arXiv},
                   Sharma, Sampark and
                   Venkat, Shashank and
                   Prasad, Shilpi},
-  title        = {tardis-sn/tardis: TARDIS v2026.11.08},
+  title        = {tardis-sn/tardis: TARDIS v2026.11.29},
   month        = nov,
   year         = 2026,
   publisher    = {Zenodo},
-  version      = {release-2026.11.08},
-  doi          = {10.5281/zenodo.24046400},
-  url          = {https://doi.org/10.5281/zenodo.24046400},
+  version      = {release-2026.11.29},
+  doi          = {10.5281/zenodo.24640326},
+  url          = {https://doi.org/10.5281/zenodo.24640326},
 }
 ```
