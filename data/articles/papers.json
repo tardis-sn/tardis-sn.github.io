@@ -15,6 +15,7 @@
         "year": "2014",
         "publisher": "OUP",
         "citation": [
+            "2014arXiv1412.7163P",
             "2015AN....336..464D",
             "2015ApJS..217....9R",
             "2015MNRAS.450..967B",
@@ -180,6 +181,7 @@
             "2026A&A...710A.367P",
             "2026A&A...711A.262L",
             "2026A&A...712A.173T",
+            "2026A&A...716A...9B",
             "2026ApJ...997...92V",
             "2026ApJ...999...10D",
             "2026ApJ...999...93D",
@@ -188,6 +190,8 @@
             "2026ApJ..1006...86C",
             "2026ApJ..1007....7K",
             "2026ApJ..1008L...3W",
+            "2026ApJ..1013...35B",
+            "2026ApJ..1013..112B",
             "2026JApA...47...19K",
             "2026JCAP...08..013C",
             "2026LRCA...12....7B",
@@ -200,13 +204,26 @@
             "2026arXiv260121782F",
             "2026arXiv260315791O",
             "2026arXiv260400158L",
+            "2026arXiv260422928M",
             "2026arXiv260610009C",
             "2026arXiv260818342C",
-            "2026arXiv260928712B",
             "2026arXiv260935720D",
-            "2026arXiv261027807B",
             "2026arXiv261105461K"
         ]
+    },
+    {
+        "author": [
+            "Parrent, J. T."
+        ],
+        "bibstem": [
+            "arXiv",
+            "arXiv1412"
+        ],
+        "title": [
+            "On the Spectroscopic Boundaries Between Normal and Peculiar Type~I Supernovae"
+        ],
+        "year": "2014",
+        "bibcode": "2014arXiv1412.7163P"
     },
     {
         "author": [
@@ -2713,7 +2730,7 @@
             "A Spatially Resolved Study of Hard X-Ray Emission in Kepler's Supernova Remnant: Indications of Different Regimes of Particle Acceleration"
         ],
         "year": "2022",
-        "publisher": "IOP",
+        "publisher": "UChicago",
         "bibcode": "2022ApJ...935..152S"
     },
     {
@@ -5098,6 +5115,113 @@
     },
     {
         "author": [
+            "Barna, Barnab\u00e1s",
+            "Singh, Mridweeka",
+            "Kwok, Lindsey A.",
+            "Jha, Saurabh W.",
+            "Dastidar, R.",
+            "Larison, Conor",
+            "Filippenko, Alexei V.",
+            "Anderson, J. P.",
+            "Andrews, Jennifer E.",
+            "Andrews, Moira",
+            "Anupama, G. C.",
+            "Arunachalam, Prasiddha",
+            "Auchettl, Katie",
+            "B\u00e1nhidi, Dominik",
+            "Azalee Bostroem, K.",
+            "Brink, Thomas G.",
+            "Cartier, R\u00e9gis",
+            "Chen, Ping",
+            "Chen, T.-W.",
+            "Christy, Collin T.",
+            "Coulter, David A.",
+            "Covarrubias, Sofia",
+            "Davis, Kyle W.",
+            "Dickinson, Connor B.",
+            "Dong, Yize",
+            "Farah, Joseph",
+            "Fl\u00f6rs, Andreas",
+            "Foley, Ryan J.",
+            "Franz, Noah",
+            "Fremling, Christoffer",
+            "Galbany, Llu\u00eds",
+            "Gangopadhyay, Anjasha",
+            "Garg, Aarna",
+            "Gates, Elinor L.",
+            "Graur, Or",
+            "Gromadzki, Mariusz",
+            "Hiramatsu, Daichi",
+            "Hoang, Emily",
+            "Andrew Howell, D.",
+            "Hsu, Brian",
+            "Johansson, Joel",
+            "Joshi, Arti",
+            "Kahinga, Lordrick A.",
+            "Kaur, Ravjit",
+            "Kumar, Sahana",
+            "Kumnurdmanee, Piramon",
+            "Kuncarayakti, Hanindyo",
+            "Liu, Chang",
+            "Maeda, Keiichi",
+            "Maguire, Kate",
+            "Martin, Bailey",
+            "McCully, Curtis",
+            "Mehta, Darshana",
+            "Menotti, Luca M.",
+            "Metevier, Anne J.",
+            "Miller, A. A.",
+            "Misra, Kuntal",
+            "Mochn\u00e1cs, Erika",
+            "M\u00fcller-Bravo, T. E.",
+            "Newsome, Megan",
+            "Gonzalez, Estefania Padilla",
+            "Patra, Kishore C.",
+            "Pearson, Jeniveve",
+            "Piro, Anthony L.",
+            "Polin, Abigail",
+            "Ravi, Aravind P.",
+            "Rest, Armin",
+            "Meza Retamal, Nicolas",
+            "Robinson, O. M.",
+            "Rojas-Bravo, C\u00e9sar",
+            "Sahu, Devendra K.",
+            "Sand, David J.",
+            "Schmidt, Brian P.",
+            "Schulze, Steve",
+            "Schwab, Michaela",
+            "Shrestha, Manisha",
+            "Siebert, Matthew R.",
+            "Simha, Sunil",
+            "Smith, Nathan",
+            "Sollerman, Jesper",
+            "Srivastav, Shubham",
+            "Subrayan, Bhagya M.",
+            "Szalai, Tam\u00e1s",
+            "Taggart, Kirsty",
+            "Teja, Rishabh Singh",
+            "Terwel, Jacco H.",
+            "Tinyanont, Samaporn",
+            "Valenti, Stefano",
+            "Vink\u00f3, J\u00f3zsef",
+            "Westerling, Aya L.",
+            "Wheeler, J. Craig",
+            "Yang, Yi",
+            "Zheng, WeiKang"
+        ],
+        "bibstem": [
+            "A&A",
+            "A&A...716"
+        ],
+        "title": [
+            "Tomography analysis of the intermediate-luminosity Type Iax SN 2024pxl"
+        ],
+        "year": "2026",
+        "publisher": "Springer",
+        "bibcode": "2026A&A...716A...9B"
+    },
+    {
+        "author": [
             "Vieira, Nicholas",
             "Ruan, John J.",
             "Haggard, Daryl",
@@ -5322,6 +5446,50 @@
         "year": "2026",
         "publisher": "IOP",
         "bibcode": "2026ApJ..1008L...3W"
+    },
+    {
+        "author": [
+            "Bhattacharjee, Snehasish",
+            "Pan, Yen-Chen",
+            "Dutta, Anirban",
+            "Gupta, Shubham",
+            "Cheng, Chia-Yu",
+            "Kilpatrick, Charles D.",
+            "Siebert, Matthew R."
+        ],
+        "bibstem": [
+            "ApJ",
+            "ApJ..1013"
+        ],
+        "title": [
+            "What Shapes the Ultraviolet Spectra of Type Ia Supernovae?"
+        ],
+        "year": "2026",
+        "publisher": "IOP",
+        "bibcode": "2026ApJ..1013...35B"
+    },
+    {
+        "author": [
+            "Brown, Stephanie M.",
+            "Bulla, Mattia",
+            "Peiris, Hiranya V.",
+            "Sarin, Nikhil",
+            "Mortlock, Daniel",
+            "Thorp, Stephen",
+            "Jagwani, Gurjeet",
+            "Rosswog, Stephan",
+            "Nissanke, Samaya"
+        ],
+        "bibstem": [
+            "ApJ",
+            "ApJ..1013"
+        ],
+        "title": [
+            "Rapid and Robust Simulation-based Inference for Kilonovae"
+        ],
+        "year": "2026",
+        "publisher": "UChicago",
+        "bibcode": "2026ApJ..1013..112B"
     },
     {
         "author": [
@@ -5597,6 +5765,20 @@
     },
     {
         "author": [
+            "Magee, M. R."
+        ],
+        "bibstem": [
+            "arXiv",
+            "arXiv2604"
+        ],
+        "title": [
+            "Quantitative modelling of type Ia supernovae spectral time series III: Implications for type Ia supernovae standardisation in cosmology"
+        ],
+        "year": "2026",
+        "bibcode": "2026arXiv260422928M"
+    },
+    {
+        "author": [
             "Chen, Ting-Wan",
             "Aryan, Amar",
             "Yang, Sheng",
@@ -5681,112 +5863,6 @@
     },
     {
         "author": [
-            "Barna, Barnab\u00e1s",
-            "Singh, Mridweeka",
-            "Kwok, Lindsey A.",
-            "Jha, Saurabh W.",
-            "Dastidar, R.",
-            "Larison, Conor",
-            "Filippenko, Alexei V.",
-            "Anderson, J. P.",
-            "Andrews, Jennifer E.",
-            "Andrews, Moira",
-            "Anupama, G. C.",
-            "Arunachalam, Prasiddha",
-            "Auchettl, Katie",
-            "B\u00e1nhidi, Dominik",
-            "Bostroem, K. Azalee",
-            "Brink, Thomas G.",
-            "Cartier, R\u00e9gis",
-            "Chen, Ping",
-            "Chen, T.-W.",
-            "Christy, Collin T.",
-            "Coulter, David A.",
-            "Covarrubias, Sofia",
-            "Davis, Kyle W.",
-            "Dickinson, Connor B.",
-            "Dong, Yize",
-            "Farah, Joseph",
-            "Fl\u00f6rs, Andreas",
-            "Foley, Ryan J.",
-            "Franz, Noah",
-            "Fremling, Christoffer",
-            "Galbany, Llu\u00eds",
-            "Gangopadhyay, Anjasha",
-            "Garg, Aarna",
-            "Gates, Elinor L.",
-            "Graur, Or",
-            "Gromadzki, Mariusz",
-            "Hiramatsu, Daichi",
-            "Hoang, Emily",
-            "Howell, D. Andrew",
-            "Hsu, Brian",
-            "Johansson, Joel",
-            "Joshi, Arti",
-            "Kahinga, Lordrick A.",
-            "Kaur, Ravjit",
-            "Kumar, Sahana",
-            "Kumnurdmanee, Piramon",
-            "Kuncarayakti, Hanindyo",
-            "Liu, Chang",
-            "Maeda, Keiichi",
-            "Maguire, Kate",
-            "Martin, Bailey",
-            "McCully, Curtis",
-            "Mehta, Darshana",
-            "Menotti, Luca M.",
-            "Metevier, Anne J.",
-            "Miller, A. A.",
-            "Misra, Kuntal",
-            "Mochn\u00e1cs, Erika",
-            "M\u00fcller-Bravo, T. E.",
-            "Newsome, Megan",
-            "Padilla Gonzalez, Estefania",
-            "Patra, Kishore C.",
-            "Pearson, Jeniveve",
-            "Piro, Anthony L.",
-            "Polin, Abigail",
-            "Ravi, Aravind P.",
-            "Rest, Armin",
-            "Meza Retamal, Nicolas",
-            "Robinson, O. M.",
-            "Rojas-Bravo, C\u00e9sar",
-            "Sahu, Devendra K.",
-            "Sand, David J.",
-            "Schmidt, Brian P.",
-            "Schulze, Steve",
-            "Schwab, Michaela",
-            "Shrestha, Manisha",
-            "Siebert, Matthew R.",
-            "Simha, Sunil",
-            "Smith, Nathan",
-            "Sollerman, Jesper",
-            "Srivastav, Shubham",
-            "Subrayan, Bhagya M.",
-            "Szalai, Tam\u00e1s",
-            "Taggart, Kirsty",
-            "Singh Teja, Rishabh",
-            "Terwel, Jacco H.",
-            "Tinyanont, Samaporn",
-            "Valenti, Stefano",
-            "Vink\u00f3, J\u00f3zsef",
-            "Westerling, Aya L.",
-            "Wheeler, J. Craig",
-            "Yang, Yi",
-            "Zheng, WeiKang"
-        ],
-        "bibstem": [
-            "arXiv",
-            "arXiv2609"
-        ],
-        "title": [
-            "Tomography analysis of the intermediate-luminosity Type Iax SN 2024pxl"
-        ],
-        "year": "2026",
-        "bibcode": "2026arXiv260928712B"
-    },
-    {
-        "author": [
             "Das, Hrishav",
             "Dutta, Anirban",
             "Sahu, Devendra K.",
@@ -5803,26 +5879,6 @@
         ],
         "year": "2026",
         "bibcode": "2026arXiv260935720D"
-    },
-    {
-        "author": [
-            "Bhattacharjee, Snehasish",
-            "Pan, Yen-Chen",
-            "Dutta, Anirban",
-            "Gupta, Shubham",
-            "Cheng, Chia-Yu",
-            "Kilpatrick, Charles D.",
-            "Siebert, Matthew R."
-        ],
-        "bibstem": [
-            "arXiv",
-            "arXiv2610"
-        ],
-        "title": [
-            "What Shapes the Ultraviolet Spectra of Type Ia Supernovae?"
-        ],
-        "year": "2026",
-        "bibcode": "2026arXiv261027807B"
     },
     {
         "author": [
